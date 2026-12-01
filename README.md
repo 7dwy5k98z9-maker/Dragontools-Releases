@@ -2,32 +2,28 @@
 
 Öffentliche Veröffentlichungsinformationen unter dem Entwicklernamen **Dragon Developer**.
 
-## DragonTools 9.9.3 – 08.11.2026
+## DragonTools 9.9.5 · 01.12.2026
 
-Version 9.9.3 verbessert die Suche nach verkürzten Serientiteln und Umlaut-Schreibweisen. Die Filmbewertung erhält keinen pauschalen Bonus mehr durch ein passendes Jahr. Bei der Untertitel-Extraktion können mehrere Sprachen gewählt werden; die Wahl des Film-Zielordners wurde präzisiert. Der Windows-Energieschutz verwendet Anforderungen für laufende Aufträge.
-
-Einzelheiten stehen in [RELEASE_NOTES_v9.9.3.md](RELEASE_NOTES_v9.9.3.md).
+Diese Version verbessert die Verschiebeprüfung, den Abbruch von Verschiebeaufträgen, das Leeren der Warteliste und die Medienanalyse. Sie enthält auch die HDR10-Optimierung aus 9.9.4. Details stehen in den [Release-Hinweisen](RELEASE_NOTES_v9.9.5.md).
 
 ## Windows-Paket
 
-- Vollständiges Paket: `artifacts/DragonToolsV9.9.3-win64.zip`
-- ZIP-Prüfsumme: `artifacts/DragonToolsV9.9.3-win64.zip.sha256`
-- Anwendung: `artifacts/DragonToolsV9.9.3/DragonToolsV9.9.3.exe` mit zugehörigem `Daten/`
-- EXE-Prüfsumme: `artifacts/DragonToolsV9.9.3/DragonToolsV9.9.3.exe.sha256`, zusätzlich unter `artifacts/`
-- Paketgröße: 208105927 Bytes, 455 Dateien
-- ZIP-SHA-256: `7826a36837b4346928f73c84e1ba0a841388d77b8193e5580d390d3c397b370c`
-- EXE-SHA-256: `f1a4b4e09cb7ba435673199b0300ee1c901af0646ff597f6b419bcaa655e6308`
+- ZIP: `artifacts/DragonToolsV9.9.5-win64.zip`
+- ZIP-Prüfsumme: `artifacts/DragonToolsV9.9.5-win64.zip.sha256`
+- Anwendung: `artifacts/DragonToolsV9.9.5/DragonToolsV9.9.5.exe` mit dem zugehörigen Ordner `Daten`
+- EXE-Prüfsumme: `artifacts/DragonToolsV9.9.5.exe.sha256`
+- Paketgröße: 206737330 Bytes mit 411 Dateien
+- ZIP-SHA-256: `ce7adb67d86f918d286107571bddc7808332e606108f4cfebcd93b2e24746190`
+- EXE-SHA-256: `21dbf302f9b5014e22f1967697d554e3ef25ce3c1326e3f2b40ad2429704b13a`
 
-Das vollständige ZIP entpacken und EXE und Ordner `Daten` zusammen belassen. Python-/Qt-Laufzeitdateien und das eigenständige Handbuch mit 408 Seiten sind enthalten. Externe Medienwerkzeuge werden anhand von `TOOLS_INSTALLIEREN.txt` separat eingerichtet.
+Entpacke die ZIP vollständig und lass die EXE neben dem Ordner `Daten`. Das Paket enthält die Python- und Qt-Laufzeit, die Hilfe und das aus Word exportierte Handbuch mit 410 Seiten. Die [Werkzeuganleitung](TOOLS_INSTALLIEREN.txt) beschreibt die separate Einrichtung von FFmpeg, MediaInfo und MKVToolNix.
 
-ZIP und Prüfsummen stehen im [GitHub-Release v9.9.3](https://github.com/7dwy5k98z9-maker/Dragontools-Releases/releases/tag/v9.9.3). Große Binärdateien bleiben gemäß `.gitignore` außerhalb der Git-Historie. Ältere Versionen und lokale Artefakte bleiben erhalten.
+## Prüfungen
 
-## Prüfungen und Quellcode
-
-Die öffentliche Standardtestsuite bestand: `5741 passed, 20 skipped, 24 deselected in 437.10s (0:07:17)`. Auch die private Standardtestsuite und die zusätzlichen nativen Windows-Fenstertests bestanden. Datenschutzprüfung, statische Prüfung, Quellvalidierung, Paketvalidierung und EXE-Starttest waren erfolgreich. Alle 934 enthaltenen Anwendungsmodule wurden gegen den Quellstand geprüft; ZIP-CRC und SHA-256 sind verifiziert.
-
-Öffentlicher Quellstand: [533c263](https://github.com/7dwy5k98z9-maker/Dragontools-Public/commit/533c263e8a4440a62810fcf451834ea34464ad13).
+Das Paket wurde aus dem anonymisierten [öffentlichen Quellstand](https://github.com/7dwy5k98z9-maker/Dragontools-Public) gebaut. Die öffentliche Datenschutzprüfung, der EXE-Starttest, die Paketprüfung auf externe Medienprogramme und die ZIP-CRC-Prüfung wurden ausgeführt. Die Prüfsummen oben beziehen sich auf die lokal unter `artifacts` abgelegten Dateien.
 
 ## Lizenz
 
 Für DragonTools wurde noch keine Open-Source-Lizenz erteilt. Downloads und Quelltext gewähren keine darüber hinausgehenden Nutzungsrechte. Mitgelieferte Laufzeitbibliotheken unterliegen ihren jeweiligen Lizenzen.
+
+
