@@ -2,25 +2,25 @@
 
 Öffentliche Veröffentlichungsinformationen unter dem Entwicklernamen **Dragon Developer**.
 
-## DragonTools 9.9.5 · 01.12.2026
+## DragonTools 9.9.6 · 02.12.2026
 
-Diese Version verbessert die Verschiebeprüfung, den Abbruch von Verschiebeaufträgen, das Leeren der Warteliste und die Medienanalyse. Sie enthält auch die HDR10-Optimierung aus 9.9.4. Details stehen in den [Release-Hinweisen](RELEASE_NOTES_v9.9.5.md).
+Diese Version ergänzt den zeitgesteuerten Verschiebeauftrag, bevorzugt bei passender Audioregel die direkt kopierbare Spur und verbessert Medienanalyse, Auftragsberichte und Dateisicherheit. Alle Änderungen stehen in den [Release-Hinweisen](RELEASE_NOTES_v9.9.6.md).
 
 ## Windows-Paket
 
-- ZIP: `artifacts/DragonToolsV9.9.5-win64.zip`
-- ZIP-Prüfsumme: `artifacts/DragonToolsV9.9.5-win64.zip.sha256`
-- Anwendung: `artifacts/DragonToolsV9.9.5/DragonToolsV9.9.5.exe` mit dem zugehörigen Ordner `Daten`
-- EXE-Prüfsumme: `artifacts/DragonToolsV9.9.5.exe.sha256`
-- Paketgröße: 206737330 Bytes mit 411 Dateien
-- ZIP-SHA-256: `ce7adb67d86f918d286107571bddc7808332e606108f4cfebcd93b2e24746190`
-- EXE-SHA-256: `21dbf302f9b5014e22f1967697d554e3ef25ce3c1326e3f2b40ad2429704b13a`
+- ZIP: `artifacts/DragonToolsV9.9.6-win64.zip`
+- ZIP-Prüfsumme: `artifacts/DragonToolsV9.9.6-win64.zip.sha256`
+- Anwendung: `artifacts/DragonToolsV9.9.6/DragonToolsV9.9.6.exe` mit dem zugehörigen Ordner `Daten`
+- EXE-Prüfsumme: `artifacts/DragonToolsV9.9.6.exe.sha256`
+- Paketgröße: 206875073 Bytes mit 410 Dateien
+- ZIP-SHA-256: `f538326f3db04da05d09e09e377ee8b68ed796661dababa3dc025bcf34208419`
+- EXE-SHA-256: `d360a0d5a96fab99bfa5249e501e9bb6ad7dfed5b97aed4f8c58ead58e0a06ec`
 
-Entpacke die ZIP vollständig und lass die EXE neben dem Ordner `Daten`. Das Paket enthält die Python- und Qt-Laufzeit, die Hilfe und das aus Word exportierte Handbuch mit 410 Seiten. Die [Werkzeuganleitung](TOOLS_INSTALLIEREN.txt) beschreibt die separate Einrichtung von FFmpeg, MediaInfo und MKVToolNix.
+Entpacke die ZIP vollständig und lass die EXE neben dem Ordner `Daten`. Das Paket enthält die Python- und Qt-Laufzeit, die Hilfe und das aus Word exportierte Handbuch mit 413 Seiten. Die [Werkzeuganleitung](TOOLS_INSTALLIEREN.txt) beschreibt die separate Einrichtung von FFmpeg, MediaInfo und MKVToolNix.
 
 ## Prüfungen
 
-Das Paket wurde aus dem anonymisierten [öffentlichen Quellstand](https://github.com/7dwy5k98z9-maker/Dragontools-Public) gebaut. Die öffentliche Datenschutzprüfung, der EXE-Starttest, die Paketprüfung auf externe Medienprogramme und die ZIP-CRC-Prüfung wurden ausgeführt. Die Prüfsummen oben beziehen sich auf die lokal unter `artifacts` abgelegten Dateien.
+Das Paket wurde aus dem anonymisierten [öffentlichen Quellstand](https://github.com/7dwy5k98z9-maker/Dragontools-Public/commit/4b49056f40ff7d4259ea21c7b214b344b90c533c) gebaut. Die öffentliche Datenschutzprüfung, der Starttest der gebauten EXE, die Prüfung auf externe Medienprogramme und die ZIP-CRC-Prüfung wurden ausgeführt.
 
 ## Lizenz
 
