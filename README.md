@@ -2,25 +2,25 @@
 
 Öffentliche Veröffentlichungsinformationen unter dem Entwicklernamen **Dragon Developer**.
 
-## DragonTools 9.9.7 · 03.12.2026
+## DragonTools 9.9.8 · 03.12.2026
 
-Einzelne oder markierte Dateien lassen sich direkt aus der Warteschlange verschieben. Der allgemeine Renamer bietet Regelsätze und Rücknahme. Der Simulator prüft Quelle und geplante Ausgabe im Hintergrund. Details stehen in den [Release-Hinweisen](RELEASE_NOTES_v9.9.7.md).
+Ausgewählte SRT-Spuren lassen sich im Konverter, beim Remux und beim Einfügen global als ASS formatieren. MKV übernimmt die formatierte Spur. MP4/MOV erhält einen ASS-Sidecar. Der HDR10+-Generator verarbeitet auch geeignete HDR10-Quellen mit Dolby Vision Profil 8. Einzelheiten stehen in den [Release-Hinweisen](RELEASE_NOTES_v9.9.8.md).
 
 ## Windows-Paket
 
-- ZIP `artifacts/DragonToolsV9.9.7-win64.zip`
-- ZIP-Prüfsumme `artifacts/DragonToolsV9.9.7-win64.zip.sha256`
-- Anwendung `artifacts/DragonToolsV9.9.7/DragonToolsV9.9.7.exe` mit dem Ordner `Daten`
-- EXE-Prüfsumme `artifacts/DragonToolsV9.9.7.exe.sha256`
-- Paketgröße 207057790 Bytes mit 411 Dateien
-- ZIP-SHA-256 `d90fc49f812694f9ccbe713452f0cfd6f9f8ffc93fa422e0fafe5966b15edc6b`
-- EXE-SHA-256 `a84f78c1ae00abac412efe0ca4ba041369a78addd4fa01ba86759ad136579633`
+- ZIP `artifacts/DragonToolsV9.9.8-win64.zip`
+- ZIP-Prüfsumme `artifacts/DragonToolsV9.9.8-win64.zip.sha256`
+- Anwendung `artifacts/DragonToolsV9.9.8/DragonToolsV9.9.8.exe` mit dem Ordner `Daten`
+- EXE-Prüfsumme `artifacts/DragonToolsV9.9.8.exe.sha256`
+- Paketgröße 207030552 Bytes mit 411 Dateien
+- ZIP-SHA-256 `c76d4cb3c58872be647edf79f8c1072d1ad08dcbce0baa966c4642f08bc9ebf2`
+- EXE-SHA-256 `845f220217423115a5bb773d59f7515916d100537395b95f4c40cc1794717176`
 
-Entpacke die ZIP vollständig und lass die EXE neben dem Ordner `Daten`. Das Paket enthält die Python- und Qt-Laufzeit, die Hilfe und das Word-Handbuch als PDF mit 415 Seiten. Die [Werkzeuganleitung](TOOLS_INSTALLIEREN.txt) beschreibt die separate Einrichtung von FFmpeg, MediaInfo und MKVToolNix.
+Entpacke die ZIP vollständig und lass die EXE neben dem Ordner `Daten`. Das Paket enthält die Python- und Qt-Laufzeit, die Hilfe und das PDF-Handbuch mit 417 Seiten. Die [Werkzeuganleitung](TOOLS_INSTALLIEREN.txt) beschreibt die separate Einrichtung von FFmpeg, MediaInfo und MKVToolNix.
 
 ## Prüfungen
 
-Datenschutzprüfung, Paketprüfung, Starttest der gebauten EXE und ZIP-CRC-Prüfung sind bestanden. [Öffentlicher Quellstand](https://github.com/7dwy5k98z9-maker/Dragontools-Public/commit/d38536f246a262490cd9f78dcc85940b0098d04e)
+Datenschutzprüfung, Paketprüfung, Starttest der gebauten EXE und ZIP-CRC-Prüfung sind bestanden. Die nativen DV/HDR-Medientests wurden unter Windows ausgeführt.
 
 ## Lizenz
 
