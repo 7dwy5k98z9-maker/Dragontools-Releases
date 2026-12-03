@@ -12,9 +12,9 @@ Ausgewählte SRT-Spuren lassen sich im Konverter, beim Remux und beim Einfügen 
 - ZIP-Prüfsumme `artifacts/DragonToolsV9.9.8-win64.zip.sha256`
 - Anwendung `artifacts/DragonToolsV9.9.8/DragonToolsV9.9.8.exe` mit dem Ordner `Daten`
 - EXE-Prüfsumme `artifacts/DragonToolsV9.9.8.exe.sha256`
-- Paketgröße 207030552 Bytes mit 411 Dateien
-- ZIP-SHA-256 `c76d4cb3c58872be647edf79f8c1072d1ad08dcbce0baa966c4642f08bc9ebf2`
-- EXE-SHA-256 `845f220217423115a5bb773d59f7515916d100537395b95f4c40cc1794717176`
+- Paketgröße 207033531 Bytes mit 411 Dateien
+- ZIP-SHA-256 `b8e23522da980d0cd8a2f08ab3966ae284e19fffaaab812d8a88536ed4b06420`
+- EXE-SHA-256 `2c6057cc7c2e55d88df956e2541e0c4862f29a8c18922b4c43f825f3e206b8cf`
 
 Entpacke die ZIP vollständig und lass die EXE neben dem Ordner `Daten`. Das Paket enthält die Python- und Qt-Laufzeit, die Hilfe und das PDF-Handbuch mit 417 Seiten. Die [Werkzeuganleitung](TOOLS_INSTALLIEREN.txt) beschreibt die separate Einrichtung von FFmpeg, MediaInfo und MKVToolNix.
 
