@@ -2,25 +2,22 @@
 
 Öffentliche Veröffentlichungsinformationen unter dem Entwicklernamen **Dragon Developer**.
 
-## DragonTools 9.9.8 · 03.12.2026
+## DragonTools 10.0.0 · 04.12.2026
 
-Ausgewählte SRT-Spuren lassen sich im Konverter, beim Remux und beim Einfügen global als ASS formatieren. MKV übernimmt die formatierte Spur. MP4/MOV erhält einen ASS-Sidecar. Der HDR10+-Generator verarbeitet auch geeignete HDR10-Quellen mit Dolby Vision Profil 8. Einzelheiten stehen in den [Release-Hinweisen](RELEASE_NOTES_v9.9.8.md).
+DragonTools verwendet gültige Quellanalysen aus großen Stapeln erneut und berücksichtigt beim SRT-zu-ASS-Umbau die temporäre zweite MKV. Der Auftragsverlauf filtert Fehler und offene Nachbearbeitung. Die Updateprüfung meldet vollständig bereitgestellte Windows-Pakete. Einzelheiten stehen in den [Release-Hinweisen](RELEASE_NOTES_v10.0.0.md).
 
 ## Windows-Paket
 
-- ZIP `artifacts/DragonToolsV9.9.8-win64.zip`
-- ZIP-Prüfsumme `artifacts/DragonToolsV9.9.8-win64.zip.sha256`
-- Anwendung `artifacts/DragonToolsV9.9.8/DragonToolsV9.9.8.exe` mit dem Ordner `Daten`
-- EXE-Prüfsumme `artifacts/DragonToolsV9.9.8.exe.sha256`
-- Paketgröße 207033531 Bytes mit 411 Dateien
-- ZIP-SHA-256 `b8e23522da980d0cd8a2f08ab3966ae284e19fffaaab812d8a88536ed4b06420`
-- EXE-SHA-256 `2c6057cc7c2e55d88df956e2541e0c4862f29a8c18922b4c43f825f3e206b8cf`
+- [Aktuelle Downloads](https://github.com/7dwy5k98z9-maker/Dragontools-Releases/releases/latest)
+- ZIP `DragonToolsV10.0.0-win64.zip` mit 207109631 Bytes und 410 Dateien
+- ZIP-SHA-256 `3727636ce8157ff4aed438f724d9bd1c3716358d5b10e47e3018d35a90e1abdd`
+- EXE-SHA-256 `b9cd66ad2b65a82c6e3c49221974413f8d8e5e93d45bfee65f940b91eddda15d`
 
-Entpacke die ZIP vollständig und lass die EXE neben dem Ordner `Daten`. Das Paket enthält die Python- und Qt-Laufzeit, die Hilfe und das PDF-Handbuch mit 417 Seiten. Die [Werkzeuganleitung](TOOLS_INSTALLIEREN.txt) beschreibt die separate Einrichtung von FFmpeg, MediaInfo und MKVToolNix.
+Entpacke das ZIP vollständig und starte die EXE neben dem Ordner `Daten`. Das Paket enthält die Python- und Qt-Laufzeit, die HTML-Hilfe und das PDF-Handbuch. Die [Werkzeuganleitung](TOOLS_INSTALLIEREN.txt) beschreibt die separate Einrichtung von FFmpeg, MediaInfo und MKVToolNix.
 
-## Prüfungen
+## WinGet-Pilot
 
-Datenschutzprüfung, Paketprüfung, Starttest der gebauten EXE und ZIP-CRC-Prüfung sind bestanden. Die nativen DV/HDR-Medientests wurden unter Windows ausgeführt.
+Das [lokale WinGet-Manifest](DragonDeveloper.DragonTools.v10.0.0.yaml) verweist auf das geprüfte ZIP. Die veröffentlichte ZIP-Datei kann direkt verwendet werden.
 
 ## Lizenz
 
