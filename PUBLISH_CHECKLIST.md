@@ -1,4 +1,4 @@
-# Veröffentlichung von DragonTools 10.0.0
+# Veröffentlichung von DragonTools 10.0.1
 
 ## Quellstand
 
@@ -10,7 +10,7 @@ Privaten und öffentlichen Quellstand abgleichen. Hilfe und Changelog aktuell ha
 
 ### Build und Laufzeit
 
-Die EXE aus dem öffentlichen Quellstand ohne externe Medienwerkzeuge bauen. App-Bundle, kompilierte Anwendungsmodule und den Start der tatsächlichen EXE prüfen.
+Die EXE mit `build.bat --public` aus dem öffentlichen Quellstand bauen. Den Dragon HDR10+ Generator beilegen. App-Bundle, kompilierte Anwendungsmodule und den Start der tatsächlichen EXE prüfen.
 
 ### Artefakte
 
@@ -20,7 +20,7 @@ Die EXE mit vollständigem Daten-Ordner unter artifacts ablegen. Den Anwendungso
 
 ### Repositories und GitHub-Release
 
-Quellstand und Release-Dokumentation committen und pushen. Das GitHub-Release v10.0.0 mit dem geprüften ZIP und den zugehörigen Prüfsummen veröffentlichen. Die zusätzlichen lokalen Dateien bleiben unter artifacts erhalten.
+Quellstand und Release-Dokumentation committen und pushen. Das GitHub-Release v10.0.1 mit dem geprüften ZIP und den zugehörigen Prüfsummen veröffentlichen. Die zusätzlichen lokalen Dateien bleiben unter artifacts erhalten.
 
 Das Windows-ZIP und seine SHA-256-Datei bereits im Release-Entwurf hochladen. Größe und SHA-256 der GitHub-Artefakte mit den lokal geprüften Dateien vergleichen. Die stabile Freigabe mit der Option „Als neueste Veröffentlichung festlegen“ veröffentlichen.
 
