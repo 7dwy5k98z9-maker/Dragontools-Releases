@@ -1,4 +1,4 @@
-# Veröffentlichung von DragonTools 10.0.1
+# Veröffentlichung von DragonTools 10.0.2
 
 ## Quellstand
 
@@ -20,7 +20,7 @@ Die EXE mit vollständigem Daten-Ordner unter artifacts ablegen. Den Anwendungso
 
 ### Repositories und GitHub-Release
 
-Quellstand und Release-Dokumentation committen und pushen. Das GitHub-Release v10.0.1 mit dem geprüften ZIP und den zugehörigen Prüfsummen veröffentlichen. Die zusätzlichen lokalen Dateien bleiben unter artifacts erhalten.
+Quellstand und Release-Dokumentation committen und pushen. Das GitHub-Release v10.0.2 mit dem geprüften ZIP und den zugehörigen Prüfsummen veröffentlichen. Die zusätzlichen lokalen Dateien bleiben unter artifacts erhalten.
 
 Das Windows-ZIP und seine SHA-256-Datei bereits im Release-Entwurf hochladen. Größe und SHA-256 der GitHub-Artefakte mit den lokal geprüften Dateien vergleichen. Die stabile Freigabe mit der Option „Als neueste Veröffentlichung festlegen“ veröffentlichen.
 
