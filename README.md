@@ -9,9 +9,9 @@ Die Stapelvorschau berücksichtigt Ausgabenamen und Codecs pro Datei. Standardun
 ## Windows-Paket
 
 - [Veröffentlichte GitHub-Downloads](https://github.com/7dwy5k98z9-maker/Dragontools-Releases/releases/latest)
-- Lokal vorbereitetes ZIP `DragonToolsV10.0.4-win64.zip` mit 223220533 Bytes und 411 Dateien
-- ZIP-SHA-256 `6f2faecffb7b2567eaec144ba14a1462d042d740692ada554111b8a627c0b95b`
-- EXE-SHA-256 `78deb06b3c7266d2185a38ffc9e99bb63ee89ae750a2a65ca95becf60294ff3c`
+- Lokal vorbereitetes ZIP `DragonToolsV10.0.4-win64.zip` mit 223219897 Bytes und 411 Dateien
+- ZIP-SHA-256 `b2d90ed8a97fb9131a464460003e51f6922c06bbe58e6b07be137fb7fc667256`
+- EXE-SHA-256 `d362b061d464fbb14a659ad41516ca762ff868960adaa10abbe1aafc067c029d`
 
 Entpacke das ZIP vollständig und starte die EXE neben dem Ordner `Daten`. Das Paket enthält die Python- und Qt-Laufzeit, den Dragon HDR10+ Generator, die HTML-Hilfe und das PDF-Handbuch. Die [Werkzeuganleitung](TOOLS_INSTALLIEREN.txt) beschreibt die separate Einrichtung externer Medienwerkzeuge.
 
