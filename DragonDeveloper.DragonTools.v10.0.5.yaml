@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+PackageIdentifier: DragonDeveloper.DragonTools
+PackageVersion: 10.0.5
+PackageLocale: de-DE
+Publisher: Dragon Developer
+PublisherUrl: https://github.com/7dwy5k98z9-maker/Dragontools-Public
+PackageName: DragonTools
+PackageUrl: https://github.com/7dwy5k98z9-maker/Dragontools-Releases
+License: Proprietary
+ShortDescription: Windows-Anwendung zur Analyse, Konvertierung und Verwaltung von Mediendateien
+Installers:
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: DragonToolsV10.0.5/DragonToolsV10.0.5.exe
+  InstallerUrl: https://github.com/7dwy5k98z9-maker/Dragontools-Releases/releases/download/v10.0.5/DragonToolsV10.0.5-win64.zip
+  InstallerSha256: 6A0C3D23BDC5F4396FD2B89FD79D7D1552B8087094F5221D003F7A18DAAA0DDC
+ManifestType: singleton
+ManifestVersion: 1.6.0
