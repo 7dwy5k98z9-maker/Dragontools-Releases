@@ -15,6 +15,6 @@ Installers:
   NestedInstallerFiles:
   - RelativeFilePath: DragonToolsV10.0.5/DragonToolsV10.0.5.exe
   InstallerUrl: https://github.com/7dwy5k98z9-maker/Dragontools-Releases/releases/download/v10.0.5/DragonToolsV10.0.5-win64.zip
-  InstallerSha256: 9E707C9C87A24DB56FDC9A1F6B5E833C87D207CD0D7708216088590277176B56
+  InstallerSha256: 79590C2EE6210E0095508CB0EAA3E284F4CA6411DFE9387B7BC92A833798A2D4
 ManifestType: singleton
 ManifestVersion: 1.6.0
